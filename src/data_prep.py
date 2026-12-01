@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Preparacion e integracion de fuentes de datos (peliculas y series).
 
 Ejecutar desde la raiz del proyecto:

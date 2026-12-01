@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Calculo de los KPIs definidos en docs/ficha_kpis.md.
 
 `build_kpis(df, bridge)` devuelve una tabla en formato largo (una fila por valor):

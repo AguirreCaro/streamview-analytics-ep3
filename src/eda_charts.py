@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Graficos estaticos del analisis exploratorio (EDA).
 
 Cada funcion `g_*` construye un grafico y, si `guardar=True`, lo exporta a images/.

@@ -1,17 +1,11 @@
-// StreamView Analytics - EP5 - Medidas DAX del dashboard
+// StreamView Analytics - Evaluación Final Transversal - Medidas DAX del dashboard
 //
-// Se escriben con los nombres que quedan DESPUÉS de renombrar el modelo (guía, paso 2):
-//   tablas: contenido (antes «streamview_powerbi (1)») y genero_puente
-//   columnas: las de data/processed/streamview_powerbi.csv y genero_puente.csv
-// Cada medida tiene su cifra de control en dashboard/cifras_de_control.csv (python src/cifras_control.py).
+// Tablas del modelo: contenido (una fila por título) y genero_puente (una fila por género de cada título).
+// Columnas: las de data/processed/streamview_powerbi.csv y genero_puente.csv.
+// Cada medida tiene su cifra de control en dashboard/cifras_de_control.csv (se regenera con python src/cifras_control.py).
 //
-// Cómo usarlas: en la vista de datos, selecciona la medida existente (ver mapa_nombres.csv), pega la expresión
-// y cambia el nombre. Las medidas nuevas se crean con «Nueva medida». Después de cada medida, define el formato
-// indicado en el comentario (pestaña «Herramientas de medida»).
-//
-// Antes de empezar, en la vista de modelo comprueba la relación genero_puente[content_id] -> contenido[id_contenido]:
-// la dirección del filtro cruzado debe ser «Ambas», porque los gráficos por género dependen de ella.
-// (Los gráficos actuales ya funcionan así; no la cambies.)
+// Relación del modelo: genero_puente[id_contenido] -> contenido[id_contenido], con dirección del filtro cruzado
+// «Ambas», porque los gráficos por género dependen de ella. Cada medida indica en su comentario el formato que se le aplica.
 
 
 // ---------- Indicadores base ----------

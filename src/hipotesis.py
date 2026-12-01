@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Hipotesis del EDA y como se validaron (ciclo Visual Analytics: patron -> hipotesis -> validacion).
 
 `tabla_hipotesis(df, bridge)` recalcula cada cifra con los datos procesados, de modo que el

@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Cifras de control para verificar el dashboard de Power BI.
 
 Calcula, con pandas y directamente sobre los datos procesados, el valor que debe mostrar cada

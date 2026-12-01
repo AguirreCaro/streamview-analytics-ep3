@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Capa unica de traduccion al espanol de los datos procesados.
 
 Los CSV de data/raw/ no se modifican (son la fuente oficial). La traduccion se aplica una sola

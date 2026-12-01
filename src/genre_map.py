@@ -1,5 +1,5 @@
 """
-StreamView Analytics - EP5 Visualizacion de Datos
+StreamView Analytics - Evaluacion Final Transversal - Visualizacion de Datos
 Taxonomia unificada de generos para peliculas y series.
 
 Las dos fuentes usan etiquetas distintas (peliculas: "Action", "Science Fiction";

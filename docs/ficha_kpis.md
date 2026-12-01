@@ -1,4 +1,4 @@
-# Ficha de KPIs — StreamView Analytics (EP3)
+# Ficha de KPIs — StreamView Analytics
 
 Fuente única de verdad de los KPIs del proyecto: el cálculo está en `src/kpis.py`, los valores de referencia en `data/processed/kpis_resumen.csv` y cada tarjeta del dashboard (Power BI) debe coincidir con ellos. La misma tabla está en `docs/ficha_kpis.csv`.
 

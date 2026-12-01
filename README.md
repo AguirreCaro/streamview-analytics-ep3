@@ -1,14 +1,25 @@
-# StreamView Analytics — Proyecto EP5
+# StreamView Analytics — Evaluación Final Transversal
 
-Proyecto de la **Evaluación Parcial N°5** (continuación de EP3) de *ADY1104 — Visualización de Datos* (Duoc UC). Caso: **StreamView Analytics**.
-Integra dos fuentes (películas y series), calcula los KPIs del catálogo, genera los gráficos del análisis exploratorio y contiene el dashboard de Power BI y los documentos del proyecto. **Todo el proyecto está en esta carpeta.**
+Proyecto de la **Evaluación Final Transversal** de *ADY1104 — Visualización de Datos* (Duoc UC). Caso: **StreamView Analytics**.
+Integra dos fuentes (películas y series), calcula los KPIs del catálogo, genera los gráficos del análisis exploratorio y contiene el dashboard de Power BI y los documentos del proyecto (informe ejecutivo y presentación). **Todo el proyecto está en esta carpeta.**
 
 **Grupo 5:** Carolina Aguirre · Javier Albornoz.
+
+## Entregables de la evaluación
+
+| Entregable de la pauta | Dónde está |
+|---|---|
+| Informe ejecutivo en PDF | `docs/Informe_Ejecutivo_Final.pdf` (versión editable: `.docx`) |
+| Dashboard interactivo | `dashboard/Visualizacion_Final.pbix` (Power BI, 5 páginas) |
+| Presentación ejecutiva | `docs/Presentacion_Final_StreamView.pptx.pdf` |
+| Archivos del proyecto (código y análisis) | `src/` y `notebooks/01_EDA_StreamView.ipynb` |
+| Conjunto de datos | `data/raw/` (2 CSV oficiales sin modificar) y `data/processed/` (generado por `src/data_prep.py`) |
+| Carpeta con estructura profesional | Esta carpeta: `data/`, `notebooks/`, `dashboard/`, `images/`, `src/`, `docs/` y `README.md` |
 
 ## Estructura
 
 ```
-StreamView_EP5/
+StreamView_Final/
 ├── data/
 │   ├── raw/                       # 2 CSV oficiales entregados por StreamView (Netflix Movies & TV Shows), sin modificar
 │   └── processed/                 # generado por src/data_prep.py
@@ -21,27 +32,21 @@ StreamView_EP5/
 │   ├── data_prep.py               # integración de las 2 fuentes, limpieza, tabla puente, validación
 │   ├── genre_map.py               # taxonomía unificada de géneros (películas y series)
 │   ├── traducciones.py            # traducción al español: tipo, géneros, países, idiomas y nombres de columna
-│   ├── hipotesis.py               # hipótesis del EDA y su validación (cifras recalculadas; tabla de la sección 3.17)
+│   ├── hipotesis.py               # hipótesis del EDA y su validación (cifras recalculadas)
 │   ├── kpis.py                    # cálculo de los KPIs de la ficha
 │   ├── cifras_control.py          # cifras esperadas de las medidas del dashboard (genera dashboard/cifras_de_control.csv)
 │   └── eda_charts.py              # gráficos estáticos (exporta los PNG de images/)
 ├── notebooks/01_EDA_StreamView.ipynb   # análisis exploratorio completo
 ├── dashboard/
-│   ├── Visualizacion_EP5.pbix     # dashboard de Power BI (5 páginas)
-│   ├── GUIA_Power_BI_EP5.md       # cómo se construyó, estado final y pendientes
+│   ├── Visualizacion_Final.pbix   # dashboard de Power BI (5 páginas)
 │   ├── consulta_powerquery.m      # consultas de Power Query a los CSV traducidos
 │   ├── medidas_dax.dax            # medidas y columna calculada del modelo
-│   ├── mapa_nombres.csv           # nombre antiguo → nombre nuevo de tablas, columnas y medidas
 │   └── cifras_de_control.csv      # valor que debe mostrar cada medida con distintos filtros
 ├── images/                        # 17 gráficos del análisis exploratorio (PNG, con período y n en el título)
 ├── docs/
-│   ├── Informe_Ejecutivo_EP5.docx # informe ejecutivo (exportar a PDF para la entrega)
-│   ├── Resumen_Ejecutivo_EP5.docx # resumen ejecutivo (Decision Brief de una página)
-│   ├── Diseño_Visualizacion_EP5.docx
-│   ├── Presentacion_EP6.pptx      # presentación (10 min + 5 de preguntas)
-│   ├── Guion_Presentacion_EP6.md  # guion, demostración y preguntas probables
-│   ├── Plan_EP5_EP6.md            # plan de trabajo y reparto entre los dos integrantes
-│   └── ficha_kpis.md / .csv       # ficha de los 36 KPIs
+│   ├── Informe_Ejecutivo_Final.pdf / .docx    # informe ejecutivo (entregable en PDF)
+│   ├── Presentacion_Final_StreamView.pptx.pdf # presentación ejecutiva (10 min + 5 de preguntas)
+│   └── ficha_kpis.md / .csv                   # ficha de los 36 KPIs
 ├── requirements.txt               # versiones exactas de las librerías
 └── README.md
 ```
@@ -57,11 +62,11 @@ Requiere **Python 3.11 o superior** (probado con 3.13) y conexión a internet so
 | 3. Preparar los datos | `python src/data_prep.py` | Imprime **31.991 filas** (limpio y Power BI), **70.521 filas** en la tabla puente, 52 filas de validación y **631 filas / 36 KPIs** |
 | 4. Generar los gráficos | `python src/eda_charts.py` | Imprime `17 graficos exportados` y deja 17 PNG en `images/` |
 | 5. Abrir el análisis | `jupyter notebook notebooks/01_EDA_StreamView.ipynb` (o ejecutarlo sin abrirlo: `jupyter nbconvert --to notebook --execute --inplace notebooks/01_EDA_StreamView.ipynb`) | Todas las celdas corren sin errores |
-| 6. Ver el dashboard | Abrir `dashboard/Visualizacion_EP5.pbix` con Power BI Desktop | Power BI abre el dashboard; si pide ubicar los datos, apuntar a `data/processed/streamview_powerbi.csv` y `genero_puente.csv` |
+| 6. Ver el dashboard | Abrir `dashboard/Visualizacion_Final.pbix` con Power BI Desktop | Power BI abre el dashboard; si pide ubicar los datos, apuntar a `data/processed/streamview_powerbi.csv` y `genero_puente.csv` |
 
-Los pasos 3 y 4 son deterministas: ejecutarlos de nuevo produce archivos idénticos.
+Los pasos 3 y 4 son deterministas: ejecutarlos de nuevo produce archivos idénticos (verificado con los CSV entregados para la evaluación final: 31.991 filas, 70.521 filas en la tabla puente, 36 KPIs y 17 gráficos idénticos byte a byte).
 
-Para el dashboard de EP5: `python src/cifras_control.py` genera `dashboard/cifras_de_control.csv` (valor esperado de cada medida; se calcula dos veces con código distinto y falla si no coinciden), y `dashboard/GUIA_Power_BI_EP5.md` explica los cambios en Power BI, con la consulta de Power Query (`consulta_powerquery.m`), las medidas (`medidas_dax.dax`) y el mapa de nombres (`mapa_nombres.csv`).
+Para el dashboard: `python src/cifras_control.py` genera `dashboard/cifras_de_control.csv` (valor esperado de cada medida; se calcula dos veces con código distinto y falla si no coinciden). La consulta de Power Query (`dashboard/consulta_powerquery.m`) y las medidas DAX (`dashboard/medidas_dax.dax`) documentan cómo se conectan los datos y cómo se calcula cada indicador.
 
 Opcional: `python src/hipotesis.py` imprime la tabla de hipótesis y validación del EDA (sección 3.17 del notebook), con cada cifra recalculada. Las pruebas de permutación y los intervalos bootstrap usan semilla fija, así que la salida es idéntica en cada ejecución; si la evidencia dejara de respaldar una hipótesis, el veredicto cambia a «Revisar».
 
@@ -88,7 +93,7 @@ Notas:
 - No se traducen los nombres propios: títulos, directores y reparto.
 - `generos` es la lista de géneros con la taxonomía unificada (de ahí sale la tabla puente); `generos_fuente` conserva las etiquetas originales de la fuente, traducidas (`Infantil`, `Acción y aventura`…). `rating_fuente` es la columna `rating` original (repite el puntaje) y no se usa en el análisis; el puntaje 0-10 se llama ahora `rating`.
 - Si aparece un valor sin traducir (por ejemplo un país nuevo), `python src/data_prep.py` se detiene con un mensaje que indica qué agregar a `src/traducciones.py`.
-- Con el cambio de nombres, el `.pbix` debe volver a apuntar a las columnas nuevas de `data/processed/streamview_powerbi.csv` y `genero_puente.csv`.
+- El `.pbix` usa los nombres de columna en español de `data/processed/streamview_powerbi.csv` y `genero_puente.csv`; si Power BI pide ubicar los datos, hay que apuntar a esos archivos.
 
 ## Qué hace `data_prep.py`
 
@@ -101,7 +106,7 @@ Notas:
 
 ## KPIs
 
-Los 36 KPIs del proyecto (cubren la lista de KPIs del caso semestral que los datos permiten calcular; la distribución por clasificación etaria no es posible porque `rating_fuente` repite el puntaje `vote_average`) (fórmula, filtro, unidad, tipo de contenido y decisión que apoyan) están en **`docs/ficha_kpis.md`** (y `.csv`). `data/processed/kpis_resumen.csv` trae el valor de cada uno para los filtros `Todos`, `Movie` y `TV Show`; el dashboard debe coincidir con esos valores. Los KPIs financieros no aplican a series.
+Los 36 KPIs del proyecto (cubren la lista de KPIs del caso semestral que los datos permiten calcular; la distribución por clasificación etaria no es posible porque `rating_fuente` repite el puntaje `vote_average`) (fórmula, filtro, unidad, tipo de contenido y decisión que apoyan) están en **`docs/ficha_kpis.md`** (y `.csv`). `data/processed/kpis_resumen.csv` trae el valor de cada uno para los filtros `Todos`, `Película` y `Serie`; el dashboard debe coincidir con esos valores. Los KPIs financieros no aplican a series.
 
 ## Validación de los datos
 

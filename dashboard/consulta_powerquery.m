@@ -1,16 +1,14 @@
-// StreamView Analytics - EP5 - Consultas de Power Query para el dashboard
+// StreamView Analytics - Evaluación Final Transversal - Consultas de Power Query del dashboard
 //
-// Uso (ver dashboard/GUIA_Power_BI_EP5.md, paso 3):
-//   1. Inicio > Transformar datos > Administrar parámetros > Nuevo parámetro
-//        Nombre: RutaDatos   Tipo: Texto   Valor actual: la carpeta data\processed de este proyecto, CON la barra final
-//        Ejemplo: C:\Users\...\streamview-analytics-ep3-main\data\processed\
-//   2. En el Editor de Power Query abre cada consulta existente > Editor avanzado y reemplaza TODO su contenido por
-//      la consulta de este archivo que le corresponde. No cambies el nombre de las consultas.
+// Cómo se conectan los datos:
+//   1. Inicio > Transformar datos > Administrar parámetros: parámetro RutaDatos (Texto) con la carpeta
+//        data\processed de este proyecto, CON la barra final.
+//        Ejemplo: C:\Users\...\StreamView_Final\data\processed\
+//   2. Cada consulta de este archivo lee un CSV de esa carpeta (Editor avanzado).
 //
-// Las consultas entregan las columnas ya con los nombres en español (los mismos que se pusieron en el modelo
-// en el paso 2). En Power BI Desktop 2026.10, renombrar una columna en el panel Datos cambia también su nombre
-// de origen; por eso la consulta NO debe devolver los nombres antiguos en inglés (si lo hace, Power BI elimina
-// las columnas en español, agrega las inglesas y los gráficos se rompen).
+// Las consultas entregan las columnas con los nombres en español que usa el modelo del dashboard; no deben
+// devolver los nombres antiguos en inglés (si lo hacen, Power BI elimina las columnas en español y los gráficos
+// se rompen).
 //
 // Importante: los decimales del CSV usan punto (6.62). El tipo se convierte con la cultura "en-US"; si Power BI lo
 // interpretara con la configuración regional de Chile, 6.62 se leería como 662.
